@@ -1,2 +1,5 @@
-# protoagi_env
-ProtoAGI Virtual Environment v4.1 — Unified Epistemic Control Framework implementation and simulation substrate
+# ProtoAGI Environment
+
+Virtual environment and unified epistemic control framework for ProtoAGI.
+
+See V4_1_MANIFEST.md for the current specification baseline.
